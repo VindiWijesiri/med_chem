@@ -7,7 +7,7 @@ $standards = getQualityStandards();
 ?>
 
 <section class="page-banner">
-  <img src="assets/images/banner-quality.jpg" alt="" class="page-banner__bg" aria-hidden="true">
+  <img src="assets/images/banner-quality.jpg" alt="" class="page-banner__bg" width="1344" height="756" fetchpriority="high" decoding="async" aria-hidden="true">
   <div class="page-banner__overlay" aria-hidden="true"></div>
   <div class="container">
     <div class="breadcrumb"><a href="index.php">Home</a><span>/</span><span>Quality Policy</span></div>

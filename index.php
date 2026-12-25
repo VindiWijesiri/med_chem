@@ -10,10 +10,9 @@ $featuredServices = array_values(array_filter($allServices, fn($s) => !empty($s[
 <!-- 1. CINEMATIC VIDEO HERO -->
 <section class="hero-editorial">
   <div class="hero-media-layer" aria-hidden="true">
+    <img src="assets/images/about-facility.jpg" alt="" class="hero-poster" width="1344" height="756" fetchpriority="high" decoding="async">
     <canvas id="heroMolecularCanvas" class="hero-canvas"></canvas>
-    <video class="hero-video" autoplay muted loop playsinline preload="auto" poster="assets/images/about-facility.jpg">
-      <source src="assets/video/medchem-hero.mp4" type="video/mp4">
-    </video>
+    <video class="hero-video" autoplay muted loop playsinline preload="none" data-src="assets/video/medchem-hero.mp4"></video>
     <div class="hero-overlay"></div>
   </div>
 
@@ -94,7 +93,7 @@ $featuredServices = array_values(array_filter($allServices, fn($s) => !empty($s[
     <div class="arch-grid-2" style="border:none;gap:28px;">
       <article class="editorial-card reveal">
         <div class="editorial-card__media">
-          <img src="assets/images/chemistry-lab.jpg" alt="Chemistry Laboratory" loading="lazy">
+          <img src="assets/images/chemistry-lab.jpg" alt="Chemistry Laboratory" width="1344" height="756" loading="lazy" decoding="async">
         </div>
         <div class="editorial-card__body">
           <span class="index-num">01</span>
@@ -108,7 +107,7 @@ $featuredServices = array_values(array_filter($allServices, fn($s) => !empty($s[
 
       <article class="editorial-card reveal">
         <div class="editorial-card__media">
-          <img src="assets/images/medical-lab.jpg" alt="Medical Laboratory" loading="lazy">
+          <img src="assets/images/medical-lab.jpg" alt="Medical Laboratory" width="1344" height="756" loading="lazy" decoding="async">
         </div>
         <div class="editorial-card__body">
           <span class="index-num">02</span>
@@ -158,7 +157,7 @@ $featuredServices = array_values(array_filter($allServices, fn($s) => !empty($s[
 <section class="section-space">
   <div class="container split-editorial">
     <div class="split-editorial__img reveal">
-      <img src="assets/images/about-facility.jpg" alt="MedChem Laboratory Moratuwa" loading="lazy">
+      <img src="assets/images/about-facility.jpg" alt="MedChem Laboratory Moratuwa" width="1344" height="756" loading="lazy" decoding="async">
     </div>
     <div class="reveal">
       <span class="kicker">Quality &amp; Care</span>

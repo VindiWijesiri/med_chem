@@ -10,7 +10,7 @@ $medicalServices = array_values(array_filter($services, fn($s) => $s['division_s
 ?>
 
 <section class="page-banner">
-  <img src="assets/images/banner-services.jpg" alt="" class="page-banner__bg" aria-hidden="true">
+  <img src="assets/images/banner-services.jpg" alt="" class="page-banner__bg" width="1344" height="756" fetchpriority="high" decoding="async" aria-hidden="true">
   <div class="page-banner__overlay" aria-hidden="true"></div>
   <div class="container">
     <div class="breadcrumb"><a href="index.php">Home</a><span>/</span><span>Laboratory Services</span></div>
